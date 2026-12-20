@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210">
+<style>.cheio{fill:#1F2123;stroke:#AE9F1D;stroke-width:1.6;stroke-linejoin:round}.traco{stroke:#AE9F1D;stroke-width:1.6;stroke-linecap:round;fill:none}.fino{stroke-width:1.1}.ponto,.ouro{fill:#AE9F1D}.fiada{stroke:#AE9F1D;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:0 5}</style>
+<path d="M88.0,120.0 L88.0,18.0 L92.9,18.0 L92.9,26.0 L97.8,26.0 L97.8,18.0 L102.7,18.0 L102.7,26.0 L107.6,26.0 L107.6,18.0 L112.4,18.0 L112.4,26.0 L117.3,26.0 L117.3,18.0 L122.2,18.0 L122.2,26.0 L127.1,26.0 L127.1,18.0 L132.0,18.0 L132.0,120.0 Z" class="cheio"/>
+<circle cx="117.9" cy="31" r=".75" class="ponto"/>
+<circle cx="122.9" cy="31" r=".75" class="ponto"/>
+<circle cx="127.9" cy="31" r=".75" class="ponto"/>
+<circle cx="120.4" cy="36" r=".75" class="ponto"/>
+<circle cx="125.4" cy="36" r=".75" class="ponto"/>
+<circle cx="130.4" cy="36" r=".75" class="ponto"/>
+<circle cx="117.9" cy="41" r=".75" class="ponto"/>
+<circle cx="122.9" cy="41" r=".75" class="ponto"/>
+<circle cx="127.9" cy="41" r=".75" class="ponto"/>
+<circle cx="120.4" cy="46" r=".75" class="ponto"/>
+<circle cx="125.4" cy="46" r=".75" class="ponto"/>
+<circle cx="130.4" cy="46" r=".75" class="ponto"/>
+<circle cx="117.9" cy="51" r=".75" class="ponto"/>
+<circle cx="122.9" cy="51" r=".75" class="ponto"/>
+<circle cx="127.9" cy="51" r=".75" class="ponto"/>
+<circle cx="120.4" cy="56" r=".75" class="ponto"/>
+<circle cx="125.4" cy="56" r=".75" class="ponto"/>
+<circle cx="130.4" cy="56" r=".75" class="ponto"/>
+<circle cx="117.9" cy="61" r=".75" class="ponto"/>
+<circle cx="122.9" cy="61" r=".75" class="ponto"/>
+<circle cx="127.9" cy="61" r=".75" class="ponto"/>
+<circle cx="120.4" cy="66" r=".75" class="ponto"/>
+<circle cx="125.4" cy="66" r=".75" class="ponto"/>
+<circle cx="130.4" cy="66" r=".75" class="ponto"/>
+<circle cx="117.9" cy="71" r=".75" class="ponto"/>
+<circle cx="122.9" cy="71" r=".75" class="ponto"/>
+<circle cx="127.9" cy="71" r=".75" class="ponto"/>
+<circle cx="120.4" cy="76" r=".75" class="ponto"/>
+<circle cx="125.4" cy="76" r=".75" class="ponto"/>
+<circle cx="130.4" cy="76" r=".75" class="ponto"/>
+<circle cx="117.9" cy="81" r=".75" class="ponto"/>
+<circle cx="122.9" cy="81" r=".75" class="ponto"/>
+<circle cx="127.9" cy="81" r=".75" class="ponto"/>
+<circle cx="120.4" cy="86" r=".75" class="ponto"/>
+<circle cx="125.4" cy="86" r=".75" class="ponto"/>
+<circle cx="130.4" cy="86" r=".75" class="ponto"/>
+<circle cx="117.9" cy="91" r=".75" class="ponto"/>
+<circle cx="122.9" cy="91" r=".75" class="ponto"/>
+<circle cx="127.9" cy="91" r=".75" class="ponto"/>
+<circle cx="120.4" cy="96" r=".75" class="ponto"/>
+<circle cx="125.4" cy="96" r=".75" class="ponto"/>
+<circle cx="130.4" cy="96" r=".75" class="ponto"/>
+<circle cx="117.9" cy="101" r=".75" class="ponto"/>
+<circle cx="122.9" cy="101" r=".75" class="ponto"/>
+<circle cx="127.9" cy="101" r=".75" class="ponto"/>
+<circle cx="120.4" cy="106" r=".75" class="ponto"/>
+<circle cx="125.4" cy="106" r=".75" class="ponto"/>
+<circle cx="130.4" cy="106" r=".75" class="ponto"/>
+<circle cx="117.9" cy="111" r=".75" class="ponto"/>
+<circle cx="122.9" cy="111" r=".75" class="ponto"/>
+<circle cx="127.9" cy="111" r=".75" class="ponto"/>
+<circle cx="120.4" cy="116" r=".75" class="ponto"/>
+<circle cx="125.4" cy="116" r=".75" class="ponto"/>
+<circle cx="130.4" cy="116" r=".75" class="ponto"/>
+<line x1="110" y1="48" x2="110" y2="58" class="traco"/>
+<line x1="101" y1="72" x2="101" y2="80" class="traco"/>
+<line x1="119" y1="72" x2="119" y2="80" class="traco"/>
+<path d="M84,34 L136,34" class="traco fino"/>
+<path d="M58.0,124.0 L58.0,68.0 L62.0,68.0 L62.0,74.0 L66.0,74.0 L66.0,68.0 L70.0,68.0 L70.0,74.0 L74.0,74.0 L74.0,68.0 L78.0,68.0 L78.0,124.0 Z" class="cheio"/>
+<circle cx="71.6" cy="79" r=".75" class="ponto"/>
+<circle cx="74.1" cy="84" r=".75" class="ponto"/>
+<circle cx="71.6" cy="89" r=".75" class="ponto"/>
+<circle cx="74.1" cy="94" r=".75" class="ponto"/>
+<circle cx="71.6" cy="99" r=".75" class="ponto"/>
+<circle cx="74.1" cy="104" r=".75" class="ponto"/>
+<circle cx="71.6" cy="109" r=".75" class="ponto"/>
+<circle cx="74.1" cy="114" r=".75" class="ponto"/>
+<circle cx="71.6" cy="119" r=".75" class="ponto"/>
+<line x1="68" y1="90" x2="68" y2="97" class="traco"/>
+<path d="M142.0,124.0 L142.0,64.0 L146.0,64.0 L146.0,70.0 L150.0,70.0 L150.0,64.0 L154.0,64.0 L154.0,70.0 L158.0,70.0 L158.0,64.0 L162.0,64.0 L162.0,124.0 Z" class="cheio"/>
+<circle cx="155.6" cy="75" r=".75" class="ponto"/>
+<circle cx="158.1" cy="80" r=".75" class="ponto"/>
+<circle cx="155.6" cy="85" r=".75" class="ponto"/>
+<circle cx="158.1" cy="90" r=".75" class="ponto"/>
+<circle cx="155.6" cy="95" r=".75" class="ponto"/>
+<circle cx="158.1" cy="100" r=".75" class="ponto"/>
+<circle cx="155.6" cy="105" r=".75" class="ponto"/>
+<circle cx="158.1" cy="110" r=".75" class="ponto"/>
+<circle cx="155.6" cy="115" r=".75" class="ponto"/>
+<circle cx="158.1" cy="120" r=".75" class="ponto"/>
+<line x1="152" y1="86" x2="152" y2="93" class="traco"/>
+<path d="M30.0,160.0 L30.0,106.0 L34.6,106.0 L34.6,112.0 L39.1,112.0 L39.1,106.0 L43.7,106.0 L43.7,112.0 L48.3,112.0 L48.3,106.0 L52.9,106.0 L52.9,112.0 L57.4,112.0 L57.4,106.0 L62.0,106.0 L62.0,112.0 L66.6,112.0 L66.6,106.0 L71.1,106.0 L71.1,112.0 L75.7,112.0 L75.7,106.0 L80.3,106.0 L80.3,112.0 L84.9,112.0 L84.9,106.0 L89.4,106.0 L89.4,112.0 L94.0,112.0 L94.0,106.0 L98.6,106.0 L98.6,112.0 L103.1,112.0 L103.1,106.0 L107.7,106.0 L107.7,112.0 L112.3,112.0 L112.3,106.0 L116.9,106.0 L116.9,112.0 L121.4,112.0 L121.4,106.0 L126.0,106.0 L126.0,112.0 L130.6,112.0 L130.6,106.0 L135.1,106.0 L135.1,112.0 L139.7,112.0 L139.7,106.0 L144.3,106.0 L144.3,112.0 L148.9,112.0 L148.9,106.0 L153.4,106.0 L153.4,112.0 L158.0,112.0 L158.0,106.0 L162.6,106.0 L162.6,112.0 L167.1,112.0 L167.1,106.0 L171.7,106.0 L171.7,112.0 L176.3,112.0 L176.3,106.0 L180.9,106.0 L180.9,112.0 L185.4,112.0 L185.4,106.0 L190.0,106.0 L190.0,160.0 Z" class="cheio"/>
+<path d="M100,160 L100,140 A10,10 0 0 1 120,140 L120,160" class="cheio"/>
+<path d="M104,160 L104,141 A6,6 0 0 1 116,141 L116,160" class="traco fino"/>
+<path d="M14.0,162.0 L14.0,77.0 L19.6,77.0 L19.6,84.0 L25.2,84.0 L25.2,77.0 L30.8,77.0 L30.8,84.0 L36.4,84.0 L36.4,77.0 L42.0,77.0 L42.0,162.0 Z" class="cheio"/>
+<circle cx="33.0" cy="89" r=".75" class="ponto"/>
+<circle cx="38.0" cy="89" r=".75" class="ponto"/>
+<circle cx="35.5" cy="94" r=".75" class="ponto"/>
+<circle cx="33.0" cy="99" r=".75" class="ponto"/>
+<circle cx="38.0" cy="99" r=".75" class="ponto"/>
+<circle cx="35.5" cy="104" r=".75" class="ponto"/>
+<circle cx="33.0" cy="109" r=".75" class="ponto"/>
+<circle cx="38.0" cy="109" r=".75" class="ponto"/>
+<circle cx="35.5" cy="114" r=".75" class="ponto"/>
+<circle cx="33.0" cy="119" r=".75" class="ponto"/>
+<circle cx="38.0" cy="119" r=".75" class="ponto"/>
+<circle cx="35.5" cy="124" r=".75" class="ponto"/>
+<circle cx="33.0" cy="129" r=".75" class="ponto"/>
+<circle cx="38.0" cy="129" r=".75" class="ponto"/>
+<circle cx="35.5" cy="134" r=".75" class="ponto"/>
+<circle cx="33.0" cy="139" r=".75" class="ponto"/>
+<circle cx="38.0" cy="139" r=".75" class="ponto"/>
+<circle cx="35.5" cy="144" r=".75" class="ponto"/>
+<circle cx="33.0" cy="149" r=".75" class="ponto"/>
+<circle cx="38.0" cy="149" r=".75" class="ponto"/>
+<circle cx="35.5" cy="154" r=".75" class="ponto"/>
+<circle cx="33.0" cy="159" r=".75" class="ponto"/>
+<circle cx="38.0" cy="159" r=".75" class="ponto"/>
+<line x1="28" y1="102" x2="28" y2="111" class="traco"/>
+<line x1="28" y1="128" x2="28" y2="137" class="traco"/>
+<path d="M178.0,162.0 L178.0,81.0 L183.6,81.0 L183.6,88.0 L189.2,88.0 L189.2,81.0 L194.8,81.0 L194.8,88.0 L200.4,88.0 L200.4,81.0 L206.0,81.0 L206.0,162.0 Z" class="cheio"/>
+<circle cx="197.0" cy="93" r=".75" class="ponto"/>
+<circle cx="202.0" cy="93" r=".75" class="ponto"/>
+<circle cx="199.5" cy="98" r=".75" class="ponto"/>
+<circle cx="197.0" cy="103" r=".75" class="ponto"/>
+<circle cx="202.0" cy="103" r=".75" class="ponto"/>
+<circle cx="199.5" cy="108" r=".75" class="ponto"/>
+<circle cx="197.0" cy="113" r=".75" class="ponto"/>
+<circle cx="202.0" cy="113" r=".75" class="ponto"/>
+<circle cx="199.5" cy="118" r=".75" class="ponto"/>
+<circle cx="197.0" cy="123" r=".75" class="ponto"/>
+<circle cx="202.0" cy="123" r=".75" class="ponto"/>
+<circle cx="199.5" cy="128" r=".75" class="ponto"/>
+<circle cx="197.0" cy="133" r=".75" class="ponto"/>
+<circle cx="202.0" cy="133" r=".75" class="ponto"/>
+<circle cx="199.5" cy="138" r=".75" class="ponto"/>
+<circle cx="197.0" cy="143" r=".75" class="ponto"/>
+<circle cx="202.0" cy="143" r=".75" class="ponto"/>
+<circle cx="199.5" cy="148" r=".75" class="ponto"/>
+<circle cx="197.0" cy="153" r=".75" class="ponto"/>
+<circle cx="202.0" cy="153" r=".75" class="ponto"/>
+<circle cx="199.5" cy="158" r=".75" class="ponto"/>
+<line x1="192" y1="106" x2="192" y2="115" class="traco"/>
+<line x1="192" y1="132" x2="192" y2="141" class="traco"/>
+<line x1="44" y1="126" x2="96" y2="126" class="fiada"/>
+<line x1="124" y1="126" x2="176" y2="126" class="fiada"/>
+<line x1="44" y1="138" x2="96" y2="138" class="fiada"/>
+<line x1="124" y1="138" x2="176" y2="138" class="fiada"/>
+<line x1="44" y1="150" x2="96" y2="150" class="fiada"/>
+<line x1="124" y1="150" x2="176" y2="150" class="fiada"/>
+<path d="M4,168 L16,159 L30,163 L44,156 L60,162 L78,157 L96,163 L114,157 L130,162 L148,156 L166,161 L184,155 L202,161 L216,169 L208,181 L190,188 L170,185 L150,192 L126,188 L104,195 L80,189 L58,193 L36,187 L16,184 Z" class="cheio"/>
+<path d="M30,172 L42,168 L50,176" class="traco fino"/>
+<path d="M60,180 L70,173 L84,178" class="traco fino"/>
+<path d="M108,176 L120,170 L128,178 L138,175" class="traco fino"/>
+<path d="M158,172 L170,168 L182,174" class="traco fino"/>
+<path d="M190,180 L200,173" class="traco fino"/>
+<circle cx="110" cy="10" r="2.4" class="ouro"/><line x1="110" y1="12.5" x2="110" y2="18" class="traco"/>
+</svg>

@@ -1,0 +1,326 @@
+{
+  "estilos": [
+    {
+      "id": "borneo",
+      "nome": {
+        "pt": "Borneo",
+        "en": "Borneo"
+      },
+      "texto": {
+        "pt": "Formas pretas, preenchidas e curvas, inspiradas na tatuagem tradicional do Bornéu.",
+        "en": "Bold, solid black curves inspired by traditional tattooing from Borneo."
+      },
+      "capa": "borneo-05.jpg",
+      "fotos": [
+        {
+          "foto": "borneo-14.jpg",
+          "w": 1124,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-13.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-12.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-11.jpg",
+          "w": 1050,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-10.jpg",
+          "w": 1050,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-09.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-08.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-07.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-06.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-05.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-04.jpg",
+          "w": 1050,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-03.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-02.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "borneo-01.jpg",
+          "w": 1120,
+          "h": 1400
+        }
+      ]
+    },
+    {
+      "id": "botanico",
+      "nome": {
+        "pt": "Botânico",
+        "en": "Botanical"
+      },
+      "texto": {
+        "pt": "Flores, folhas e plantas em linha fina e pontilhado.",
+        "en": "Flowers, leaves and plants in fine line and dotwork."
+      },
+      "capa": "botanico-06.jpg",
+      "fotos": [
+        {
+          "foto": "botanico-23.jpg",
+          "w": 1050,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-22.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-21.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-20.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-19.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-18.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-17.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-16.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-15.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-14.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-13.jpg",
+          "w": 512,
+          "h": 640
+        },
+        {
+          "foto": "botanico-12.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-11.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-10.jpg",
+          "w": 1400,
+          "h": 1050
+        },
+        {
+          "foto": "botanico-09.jpg",
+          "w": 1400,
+          "h": 1050
+        },
+        {
+          "foto": "botanico-08.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-07.jpg",
+          "w": 1119,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-06.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "botanico-05.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "botanico-04.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "botanico-03.jpg",
+          "w": 934,
+          "h": 960
+        },
+        {
+          "foto": "botanico-02.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "botanico-01.jpg",
+          "w": 768,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "id": "berber",
+      "nome": {
+        "pt": "Berber",
+        "en": "Berber"
+      },
+      "texto": {
+        "pt": "Símbolos geométricos inspirados nas tatuagens tradicionais berberes, do Norte de África.",
+        "en": "Geometric symbols inspired by traditional Berber tattoos from North Africa."
+      },
+      "capa": "berber-15.jpg",
+      "fotos": [
+        {
+          "foto": "berber-19.jpg",
+          "w": 1124,
+          "h": 1400
+        },
+        {
+          "foto": "berber-18.jpg",
+          "w": 1050,
+          "h": 1400
+        },
+        {
+          "foto": "berber-17.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-16.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-15.jpg",
+          "w": 1214,
+          "h": 1400
+        },
+        {
+          "foto": "berber-14.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-13.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-12.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-11.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-10.jpg",
+          "w": 1298,
+          "h": 1400
+        },
+        {
+          "foto": "berber-09.jpg",
+          "w": 1120,
+          "h": 1400
+        },
+        {
+          "foto": "berber-08.jpg",
+          "w": 1206,
+          "h": 1400
+        },
+        {
+          "foto": "berber-07.jpg",
+          "w": 750,
+          "h": 937
+        },
+        {
+          "foto": "berber-06.jpg",
+          "w": 852,
+          "h": 640
+        },
+        {
+          "foto": "berber-05.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "berber-04.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "berber-03.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "berber-02.jpg",
+          "w": 768,
+          "h": 960
+        },
+        {
+          "foto": "berber-01.jpg",
+          "w": 960,
+          "h": 720
+        }
+      ]
+    }
+  ]
+}

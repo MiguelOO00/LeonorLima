@@ -1,0 +1,40 @@
+{
+  "projetos": [
+    {
+      "nome": {
+        "pt": "Tecido 1",
+        "en": "Fabric 1"
+      },
+      "texto": {
+        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
+        "en": "Example. Replace it with the real fabric, with its description and price."
+      },
+      "preco": 0,
+      "foto": ""
+    },
+    {
+      "nome": {
+        "pt": "Tecido 2",
+        "en": "Fabric 2"
+      },
+      "texto": {
+        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
+        "en": "Example. Replace it with the real fabric, with its description and price."
+      },
+      "preco": 0,
+      "foto": ""
+    },
+    {
+      "nome": {
+        "pt": "Tecido 3",
+        "en": "Fabric 3"
+      },
+      "texto": {
+        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
+        "en": "Example. Replace it with the real fabric, with its description and price."
+      },
+      "preco": 0,
+      "foto": ""
+    }
+  ]
+}

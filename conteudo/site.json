@@ -1,0 +1,51 @@
+{
+  "nome": "Leonor Lima",
+  "instagram": "leonor_lima_tattooer",
+  "facebook": "leonoroliveiralima",
+  "email": "",
+  "estudio": {
+    "nome": "Blackwoods Studio",
+    "cidade": "Guimarães",
+    "morada": "Centro histórico, Guimarães",
+    "lat": 41.4425,
+    "lng": -8.2918,
+    "marcacao": {
+      "pt": "Apenas por marcação",
+      "en": "By appointment only"
+    }
+  },
+  "inicio": {
+    "frase": {
+      "pt": "Tatuagens feitas à mão, ponto a ponto, no Blackwoods Studio, em Guimarães.",
+      "en": "Tattoos made by hand, dot by dot, at Blackwoods Studio in Guimarães."
+    },
+    "sobre": {
+      "pt": [
+        "Chamo-me Leonor e sou tatuadora no Blackwoods Studio, em Guimarães.",
+        "Trabalho em dotwork, ornamental, botânico e geométrico, sempre com tintas e produtos naturais. Cada desenho é pensado para o corpo de quem o vai receber."
+      ],
+      "en": [
+        "I'm Leonor, a tattoo artist at Blackwoods Studio in Guimarães.",
+        "I do dotwork, ornamental, botanical and geometric tattoos, always with natural inks and products. Every design is made for the body of the person who wears it."
+      ]
+    }
+  },
+  "sobre": {
+    "texto": {
+      "pt": [
+        "Chamo-me Leonor Lima e sou tatuadora no Blackwoods Studio, em Guimarães.",
+        "Trabalho em dotwork, ornamental, botânico e geométrico. Gosto de desenhos que acompanham a forma do corpo e que se mantêm bonitos ao longo dos anos.",
+        "Utilizo tintas e produtos naturais em todo o trabalho, desde o desenho até ao tratamento."
+      ],
+      "en": [
+        "I'm Leonor Lima, a tattoo artist at Blackwoods Studio in Guimarães.",
+        "I do dotwork, ornamental, botanical and geometric tattoos. I like designs that follow the shape of the body and age well.",
+        "I use natural inks and products throughout my work, from the design to the aftercare."
+      ]
+    }
+  },
+  "parceria": {
+    "pt": "Em parceria com a *Bepanthene Tattoo*.",
+    "en": "In partnership with *Bepanthene Tattoo*."
+  }
+}
