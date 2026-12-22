@@ -4,11 +4,15 @@
   "estudio": {
     "nome": "Blackwoods Tattoo Studio",
     "cidade": "Guimarães",
-    "morada": "Rua Teixeira Pascoais, 339, Loja 3, Guimarães",
+    "morada": "Rua Teixeira de Pascoais, 339, Loja 3, 4800 Guimarães",
     "lat": 41.4425,
     "lng": -8.2918,
     "marcacao": "By appointment only",
-    "texto": [],
+    "texto": [
+      "Blackwoods is my own tattoo studio, in Guimarães, the city where I was born and raised.",
+      "It's where I draw and tattoo every piece. I work by appointment only, so each session is planned in advance and the time is yours.",
+      "The studio's identity, from the logo to the business cards, was designed by Sara Lima."
+    ],
     "fotos": []
   },
   "inicio": {

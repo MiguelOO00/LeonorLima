@@ -75,7 +75,9 @@ function escreverTextos() {
   //a primeira linha é a frase dela, em itálico; as outras ficam por baixo, mais pequenas;
   $("inicioBio").innerHTML = (SITE.inicio.bio || []).map((linha, i) =>
     `<p class="${i === 0 ? "inicio-frase" : "subtitulo"}">${texto(linha)}</p>`).join("");
-  $("inicioSobre").innerHTML = paragrafos(SITE.inicio.sobre);
+  //a primeira frase fica em grande, como uma citação dela; as outras ficam por baixo em texto normal;
+  const [frase, ...resto] = SITE.inicio.sobre || [];
+  $("inicioSobre").innerHTML = `<p class="quem-frase">${texto(frase)}</p>` + paragrafos(resto);
 
   $("estudioNome").textContent = e.nome;
   $("estudioCidade").textContent = e.cidade;
@@ -118,57 +120,18 @@ function desenharUltimos() {
     nome: "Tattoo by Leonor Lima"
   }));
   $("trabalhos").hidden = fotosInicio.length === 0;
-  $("ultimos").innerHTML = fotosInicio.map((f, i) => `
+  const fotos = fotosInicio.map((f, i) => `
     <button type="button" data-foto="${i}">
-      <img src="${f.mini}" alt="${f.nome}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async">
+      <img src="${f.mini}" alt="${f.nome}" width="${f.w}" height="${f.h}" decoding="async">
     </button>`).join("");
-}
-
-
-//o slider anda uma foto de cada vez; no fim volta ao princípio;
-function andarSlider(sentido) {
-  const trilho = $("ultimos");
-  const fotos = trilho.children;
-  if (fotos.length < 2) return;
-  const passo = fotos[1].offsetLeft - fotos[0].offsetLeft; //a largura de uma foto mais o espaço entre elas;
-  const noFim = trilho.scrollLeft + trilho.clientWidth >= trilho.scrollWidth - 5;
-  const noInicio = trilho.scrollLeft <= 5;
-
-  if (sentido > 0 && noFim) trilho.scrollTo({ left: 0, behavior: "smooth" });
-  else if (sentido < 0 && noInicio) trilho.scrollTo({ left: trilho.scrollWidth, behavior: "smooth" });
-  else trilho.scrollBy({ left: sentido * passo, behavior: "smooth" });
-}
-
-function ligarSlider() {
-  $("sliderAntes").addEventListener("click", () => andarSlider(-1));
-  $("sliderDepois").addEventListener("click", () => andarSlider(1));
-
-  //passa sozinho de 4 em 4 segundos, mas pára quando a pessoa está a mexer nele ou não o está a ver;
-  if (semAnimacoes) return;
-  const slider = $("slider");
-  let parado = false;
-  let aVer = false;
-  let toque;
-  slider.addEventListener("pointerenter", () => parado = true);
-  slider.addEventListener("pointerleave", () => parado = false);
-  slider.addEventListener("touchstart", () => { //no telemóvel não há rato, por isso pára 8 segundos depois de cada toque;
-    parado = true;
-    clearTimeout(toque);
-    toque = setTimeout(() => parado = false, 8000);
-  }, { passive: true });
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver((e) => aVer = e[0].isIntersecting, { threshold: 0.3 }).observe(slider);
-  }
-  setInterval(() => {
-    if (!parado && aVer && pagina === "inicio" && !$("fotoGrande").open) andarSlider(1);
-  }, 4000);
+  $("ultimos").innerHTML = duasVezes(fotos);
 }
 
 
 // ---------- 5. Portefólio ----------
 
 function desenharFiltros() {
-  const todos = { id: "todos", nome: { pt: "Todos", en: "All" } };
+  const todos = { id: "todos", nome: "All" };
   $("filtros").innerHTML = [todos, ...PORTEFOLIO.estilos].map((estilo) => `
     <button class="filtro" type="button" role="tab" data-filtro="${limpo(estilo.id)}" aria-selected="${estilo.id === estiloAtual}">
       ${texto(estilo.nome)}
@@ -230,13 +193,16 @@ function desenharFaixa() {
     <button type="button" data-foto="${i}">
       <img src="${f.mini}" alt="${limpo((f.nome))}" width="${f.w}" height="${f.h}" decoding="async">
     </button>`).join("");
-  //as fotos vão duas vezes seguidas: quando a primeira volta acaba, a segunda está no mesmo sítio e o salto não se vê;
-  $("faixaTrilho").innerHTML = fotos + fotos.replace(/<button /g, '<button tabindex="-1" aria-hidden="true" ');
+  $("faixaTrilho").innerHTML = duasVezes(fotos);
 }
 
-function ligarFaixa() {
-  const faixa = $("faixaFotos");
-  const trilho = $("faixaTrilho");
+//as fotos vão duas vezes seguidas: quando a primeira volta acaba, a segunda está no mesmo sítio e o salto não se vê;
+//as repetidas não recebem o Tab nem são lidas pelo leitor de ecrã, para não aparecerem duas vezes;
+function duasVezes(fotos) {
+  return fotos + fotos.replace(/<button /g, '<button tabindex="-1" aria-hidden="true" ');
+}
+
+function ligarFaixa(faixa, trilho) { //serve para as duas faixas, a do início e a do Sobre mim;
   let posicao = 0;
   let antes = 0;
   let parada = false;  //pára com o rato ou o dedo em cima, para dar para ver bem a foto;
@@ -396,6 +362,7 @@ function ir(destino) {
   });
   abrirMenu(false);
 
+  document.body.classList.remove("desceu");
   document.body.dataset.pagina = destino; //o CSS usa isto para a mandala do fundo ficar mais forte no início;
   if (destino === "estudio") desenharMapa(SITE.estudio); //com a página escondida o mapa não tinha tamanho;
 
@@ -431,7 +398,7 @@ const observador = ("IntersectionObserver" in window && !semAnimacoes)
 
 function revelar() { //os cartões e as fotos novas aparecem a subir quando entram no ecrã;
   if (!observador) return;
-  document.querySelectorAll(".slider, .ultimos button, .galeria button, .projeto, .quem-foto")
+  document.querySelectorAll(".ultimos button, .galeria button, .projeto, .quem-foto")
     .forEach((el) => {
       if (el.dataset.visto || el.closest("[hidden]")) return; //nas páginas escondidas espera-se pela vez delas;
       el.dataset.visto = "1";
@@ -454,6 +421,11 @@ function ligarEventos() {
     navegar(link.dataset.ir);
   });
   window.addEventListener("popstate", () => ir(paginaDoLink()));
+
+  //a mandala do início só fica forte lá em cima; quando se desce, apaga-se para não ficar por trás do texto e das fotos;
+  window.addEventListener("scroll", () => {
+    document.body.classList.toggle("desceu", scrollY > innerHeight * 0.5);
+  }, { passive: true });
 
   //antes de abrir o Instagram copia a mensagem (a de marcar ou a do produto da loja);
   document.addEventListener("click", (e) => {
@@ -536,13 +508,13 @@ async function iniciar() {
   escreverTextos();
   desenharUltimos();
   desenharFaixa();
-  desenharFiltros();
+  escolherEstilo(estiloAtual); //desenha os filtros e a galeria do portefólio;
   desenharProjetos();
   desenharEstudio();
   ligarEventos();
   ligarMapa();
-  ligarSlider();
-  ligarFaixa();
+  ligarFaixa($("faixaInicio"), $("ultimos"));
+  ligarFaixa($("faixaFotos"), $("faixaTrilho"));
   ir(paginaDoLink());
   document.body.classList.remove("a-carregar");
 

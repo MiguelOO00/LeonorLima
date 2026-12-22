@@ -15,7 +15,7 @@
   <!-- as letras pedem-se logo no início, para os títulos não aparecerem primeiro com outra letra; -->
   <link rel="preload" href="letras/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="letras/eb-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="estilos.css?v=19">
+  <link rel="stylesheet" href="estilos.css?v=23">
 </head>
 <body class="a-carregar">
 
@@ -58,9 +58,10 @@
     <section class="secao">
       <div class="wrap quem">
         <img class="quem-foto" src="imagens/leonor-estudio.jpg" alt="Leonor tattooing at the studio" width="733" height="1100" loading="lazy">
-        <div>
+        <div class="quem-texto">
           <h2 class="titulo-secao">Who is Leonor</h2>
-          <div class="texto" id="inicioSobre"></div>
+          <div id="inicioSobre"></div>
+          <p class="sobre-estilos quem-estilos"><span>_Dotwork_</span> <span>_Ornamental_</span> <span>_Botanical_</span> <span>_Geometrical_</span></p>
           <a class="mais" href="#sobre" data-ir="sobre">Read more about me</a>
         </div>
       </div>
@@ -73,14 +74,10 @@
           <h2 class="titulo-secao">Some of my work</h2>
           <a class="mais" href="#portefolio" data-ir="portefolio">See the portfolio</a>
         </div>
-        <!-- slider com as fotos todas: passa sozinho, com as setas ou a deslizar o dedo; -->
-        <div class="slider" id="slider">
-          <div class="slider-trilho" id="ultimos"></div>
-          <div class="slider-setas">
-            <button class="slider-seta" type="button" id="sliderAntes" aria-label="Previous photos">‹</button>
-            <button class="slider-seta" type="button" id="sliderDepois" aria-label="Next photos">›</button>
-          </div>
-        </div>
+      </div>
+      <!-- as fotos dela numa faixa sempre a andar, igual à do Sobre mim; -->
+      <div class="faixa-fotos faixa-inicio" id="faixaInicio" aria-label="Some of my work">
+        <div class="faixa-trilho" id="ultimos"></div>
       </div>
     </section>
 
@@ -215,6 +212,17 @@
         </div>
       </div>
 
+      <!-- como se marca uma sessão, em três passos, sem caixas à volta; -->
+      <section class="bw-passos">
+        <h2 class="titulo-secao">How booking works</h2>
+        <ol>
+          <li><span class="numero">1</span><h3>Send me your idea</h3><p>Message me on Instagram with your idea, the placement and the size.</p></li>
+          <li><span class="numero">2</span><h3>We plan it together</h3><p>We talk about the design and choose a date for the session.</p></li>
+          <li><span class="numero">3</span><h3>Come to the studio</h3><p>On the day, I'll be waiting for you at Blackwoods, in Guimarães.</p></li>
+        </ol>
+        <a class="botao ouro" data-marcar href="#" target="_blank" rel="noopener noreferrer">Book a session</a>
+      </section>
+
       <!-- fotos do estúdio; fica escondido até haver fotos no site.json; -->
       <section class="bw-galeria" id="bwGaleria" hidden>
         <h2 class="titulo-secao">Inside the studio</h2>
@@ -297,9 +305,9 @@
   </dialog>
 
   <!-- o mapa.js vem antes do site.js, porque o site.js usa as funções dele; -->
-  <script src="mapa.js?v=19"></script>
-  <script src="site.js?v=19"></script>
+  <script src="mapa.js?v=23"></script>
+  <script src="site.js?v=23"></script>
   <!-- mandala de pontos do fundo; para a tirar, apaga só esta linha; -->
-  <script src="mandala.js?v=19"></script>
+  <script src="mandala.js?v=23"></script>
 </body>
 </html>
