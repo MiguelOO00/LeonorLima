@@ -2,7 +2,7 @@
 // FUNCIONAMENTO DO SITE
 // O conteúdo vem da pasta conteudo/: site.json (textos e contactos),
 // portefolio.json (fotos por estilo) e projetos.json (a loja).
-// Os textos fixos estão no index.html em português e inglês; o CSS mostra só um.
+// Os textos fixos estão no index.html, só em inglês.
 // O mapa está no mapa.js e a mandala do início no mandala.js.
 // =========================================================
 
@@ -118,10 +118,50 @@ function desenharUltimos() {
     nome: "Tattoo by Leonor Lima"
   }));
   $("trabalhos").hidden = fotosInicio.length === 0;
-  $("ultimos").innerHTML = fotosInicio.slice(0, 8).map((f, i) => `
+  $("ultimos").innerHTML = fotosInicio.map((f, i) => `
     <button type="button" data-foto="${i}">
       <img src="${f.mini}" alt="${f.nome}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async">
     </button>`).join("");
+}
+
+
+//o slider anda uma foto de cada vez; no fim volta ao princípio;
+function andarSlider(sentido) {
+  const trilho = $("ultimos");
+  const fotos = trilho.children;
+  if (fotos.length < 2) return;
+  const passo = fotos[1].offsetLeft - fotos[0].offsetLeft; //a largura de uma foto mais o espaço entre elas;
+  const noFim = trilho.scrollLeft + trilho.clientWidth >= trilho.scrollWidth - 5;
+  const noInicio = trilho.scrollLeft <= 5;
+
+  if (sentido > 0 && noFim) trilho.scrollTo({ left: 0, behavior: "smooth" });
+  else if (sentido < 0 && noInicio) trilho.scrollTo({ left: trilho.scrollWidth, behavior: "smooth" });
+  else trilho.scrollBy({ left: sentido * passo, behavior: "smooth" });
+}
+
+function ligarSlider() {
+  $("sliderAntes").addEventListener("click", () => andarSlider(-1));
+  $("sliderDepois").addEventListener("click", () => andarSlider(1));
+
+  //passa sozinho de 4 em 4 segundos, mas pára quando a pessoa está a mexer nele ou não o está a ver;
+  if (semAnimacoes) return;
+  const slider = $("slider");
+  let parado = false;
+  let aVer = false;
+  let toque;
+  slider.addEventListener("pointerenter", () => parado = true);
+  slider.addEventListener("pointerleave", () => parado = false);
+  slider.addEventListener("touchstart", () => { //no telemóvel não há rato, por isso pára 8 segundos depois de cada toque;
+    parado = true;
+    clearTimeout(toque);
+    toque = setTimeout(() => parado = false, 8000);
+  }, { passive: true });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((e) => aVer = e[0].isIntersecting, { threshold: 0.3 }).observe(slider);
+  }
+  setInterval(() => {
+    if (!parado && aVer && pagina === "inicio" && !$("fotoGrande").open) andarSlider(1);
+  }, 4000);
 }
 
 
@@ -391,7 +431,7 @@ const observador = ("IntersectionObserver" in window && !semAnimacoes)
 
 function revelar() { //os cartões e as fotos novas aparecem a subir quando entram no ecrã;
   if (!observador) return;
-  document.querySelectorAll(".ultimos button, .galeria button, .projeto, .quem-foto")
+  document.querySelectorAll(".slider, .ultimos button, .galeria button, .projeto, .quem-foto")
     .forEach((el) => {
       if (el.dataset.visto || el.closest("[hidden]")) return; //nas páginas escondidas espera-se pela vez delas;
       el.dataset.visto = "1";
@@ -501,6 +541,7 @@ async function iniciar() {
   desenharEstudio();
   ligarEventos();
   ligarMapa();
+  ligarSlider();
   ligarFaixa();
   ir(paginaDoLink());
   document.body.classList.remove("a-carregar");

@@ -15,7 +15,7 @@
   <!-- as letras pedem-se logo no início, para os títulos não aparecerem primeiro com outra letra; -->
   <link rel="preload" href="letras/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="letras/eb-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="estilos.css?v=18">
+  <link rel="stylesheet" href="estilos.css?v=19">
 </head>
 <body class="a-carregar">
 
@@ -31,7 +31,7 @@
       <a href="#portefolio" data-ir="portefolio">Portfolio</a>
       <a href="#loja" data-ir="loja">Shop</a>
       <a href="#estudio" data-ir="estudio">The studio</a>
-    </nav>git add .
+    </nav>
     <div class="barra-acoes">
       <a class="botao ouro so-pc" data-marcar href="#" target="_blank" rel="noopener noreferrer">Book</a>
       <button class="hamburguer" id="hamburguer" type="button" aria-expanded="false" aria-controls="links" aria-label="Open the menu">
@@ -73,7 +73,14 @@
           <h2 class="titulo-secao">Some of my work</h2>
           <a class="mais" href="#portefolio" data-ir="portefolio">See the portfolio</a>
         </div>
-        <div class="ultimos" id="ultimos"></div>
+        <!-- slider com as fotos todas: passa sozinho, com as setas ou a deslizar o dedo; -->
+        <div class="slider" id="slider">
+          <div class="slider-trilho" id="ultimos"></div>
+          <div class="slider-setas">
+            <button class="slider-seta" type="button" id="sliderAntes" aria-label="Previous photos">‹</button>
+            <button class="slider-seta" type="button" id="sliderDepois" aria-label="Next photos">›</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -290,9 +297,9 @@
   </dialog>
 
   <!-- o mapa.js vem antes do site.js, porque o site.js usa as funções dele; -->
-  <script src="mapa.js?v=18"></script>
-  <script src="site.js?v=18"></script>
+  <script src="mapa.js?v=19"></script>
+  <script src="site.js?v=19"></script>
   <!-- mandala de pontos do fundo; para a tirar, apaga só esta linha; -->
-  <script src="mandala.js?v=18"></script>
+  <script src="mandala.js?v=19"></script>
 </body>
 </html>

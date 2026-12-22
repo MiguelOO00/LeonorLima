@@ -630,17 +630,6 @@ body[data-pagina="inicio"] .mandala {
   flex-wrap: wrap;
   gap: .8rem;
 }
-.estilos-lista {
-  font-family: var(--titulo);
-  font-weight: 600;
-  font-size: 1.15rem;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--ouro);
-  word-spacing: .5em;
-  margin: 1.5rem 0;
-}
-
 /* no fim do portefólio fica só uma frase ao centro, sem caixa à volta; */
 .convite {
   margin: 5rem auto 6rem;
@@ -734,6 +723,74 @@ body[data-pagina="inicio"] .mandala {
 }
 .ultimos button:hover img {
   transform: scale(1.04);
+}
+
+/* slider do início: as fotos numa fila que se arrasta para o lado e pára sempre certinha numa foto; */
+.slider-trilho {
+  display: flex;
+  gap: .8rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none; /* sem barra de scroll, anda-se com as setas ou com o dedo; */
+}
+.slider-trilho::-webkit-scrollbar {
+  display: none;
+}
+.slider-trilho button {
+  flex: 0 0 78%; /* no telemóvel vê-se um bocado da foto seguinte, para se perceber que dá para deslizar; */
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: var(--papel);
+  cursor: zoom-in;
+  scroll-snap-align: start;
+}
+.slider-trilho img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(.2, .7, .2, 1);
+}
+.slider-trilho button:hover img {
+  transform: scale(1.04);
+}
+.slider-setas {
+  display: flex;
+  justify-content: flex-end;
+  gap: .6rem;
+  margin-top: 1.2rem;
+}
+.slider-seta {
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--linha);
+  border-radius: 50%;
+  background: none;
+  color: var(--creme);
+  font: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color .3s ease, color .3s ease;
+}
+.slider-seta:hover {
+  border-color: var(--ouro);
+  color: var(--ouro);
+}
+
+@media (min-width: 700px) {
+  .slider-trilho {
+    gap: 1rem;
+  }
+  .slider-trilho button {
+    flex-basis: calc((100% - 2rem) / 3); /* três fotos de cada vez no tablet; */
+  }
+}
+@media (min-width: 1100px) {
+  .slider-trilho button {
+    flex-basis: calc((100% - 3rem) / 4); /* quatro no computador; */
+  }
 }
 
 @media (min-width: 700px) {
