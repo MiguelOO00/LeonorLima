@@ -1,40 +1,22 @@
 {
   "projetos": [
     {
-      "nome": {
-        "pt": "Tecido 1",
-        "en": "Fabric 1"
-      },
-      "texto": {
-        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
-        "en": "Example. Replace it with the real fabric, with its description and price."
-      },
+      "nome": "Tattoo voucher",
+      "texto": "Give someone a tattoo at Blackwoods Tattoo Studio. Tell me the amount and I'll prepare the voucher.",
       "preco": 0,
-      "foto": ""
+      "foto": "imagens/loja/vales.jpg"
     },
     {
-      "nome": {
-        "pt": "Tecido 2",
-        "en": "Fabric 2"
-      },
-      "texto": {
-        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
-        "en": "Example. Replace it with the real fabric, with its description and price."
-      },
+      "nome": "Prints",
+      "texto": "Linocut and etching prints of my drawings, printed by hand.",
       "preco": 0,
-      "foto": ""
+      "foto": "imagens/loja/prints.jpg"
     },
     {
-      "nome": {
-        "pt": "Tecido 3",
-        "en": "Fabric 3"
-      },
-      "texto": {
-        "pt": "Exemplo. Substitui pelo tecido verdadeiro, com a descrição e o preço.",
-        "en": "Example. Replace it with the real fabric, with its description and price."
-      },
+      "nome": "Fabric prints",
+      "texto": "Drawings printed by hand on fabric, made during my university years.",
       "preco": 0,
-      "foto": ""
+      "foto": "imagens/loja/prints-tecido.jpg"
     }
   ]
 }

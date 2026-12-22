@@ -2,14 +2,8 @@
   "estilos": [
     {
       "id": "borneo",
-      "nome": {
-        "pt": "Borneo",
-        "en": "Borneo"
-      },
-      "texto": {
-        "pt": "Formas pretas, preenchidas e curvas, inspiradas na tatuagem tradicional do Bornéu.",
-        "en": "Bold, solid black curves inspired by traditional tattooing from Borneo."
-      },
+      "nome": "Borneo",
+      "texto": "Bold, solid black curves inspired by traditional tattooing from Borneo.",
       "capa": "borneo-05.jpg",
       "fotos": [
         {
@@ -86,14 +80,8 @@
     },
     {
       "id": "botanico",
-      "nome": {
-        "pt": "Botânico",
-        "en": "Botanical"
-      },
-      "texto": {
-        "pt": "Flores, folhas e plantas em linha fina e pontilhado.",
-        "en": "Flowers, leaves and plants in fine line and dotwork."
-      },
+      "nome": "Botanical",
+      "texto": "Flowers, leaves and plants in fine line and dotwork.",
       "capa": "botanico-06.jpg",
       "fotos": [
         {
@@ -215,14 +203,8 @@
     },
     {
       "id": "berber",
-      "nome": {
-        "pt": "Berber",
-        "en": "Berber"
-      },
-      "texto": {
-        "pt": "Símbolos geométricos inspirados nas tatuagens tradicionais berberes, do Norte de África.",
-        "en": "Geometric symbols inspired by traditional Berber tattoos from North Africa."
-      },
+      "nome": "Berber",
+      "texto": "Geometric symbols inspired by traditional Berber tattoos from North Africa.",
       "capa": "berber-15.jpg",
       "fotos": [
         {

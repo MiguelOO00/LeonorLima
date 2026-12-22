@@ -1,10 +1,10 @@
 // =========================================================
 // PÁGINAS LEGAIS
-// Só trata da língua: abre na mesma língua que a pessoa escolheu no site
-// e o botão EN/PT troca e guarda a escolha.
+// Só trata da língua: o site é em inglês, por isso estas páginas abrem em inglês;
+// o botão PT fica porque a informação para os consumidores em Portugal tem de existir em português.
 // =========================================================
 
-let lingua = "pt";
+let lingua = "en";
 
 function mudarLingua(nova) {
   lingua = nova;

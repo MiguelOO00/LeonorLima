@@ -220,7 +220,7 @@ function letreiro(ctx, texto, x, y, tamanho, cor, espaco, letra) { //texto espaÃ
   ctx.restore();
 }
 
-function desenharMapa(estudio, lingua) {
+function desenharMapa(estudio) {
   const cena = document.getElementById("mapaCena");
   const plano = document.getElementById("mapaPlano");
   const tela = document.getElementById("mapaTerra");
@@ -275,9 +275,8 @@ function desenharMapa(estudio, lingua) {
   ctx.restore();
 
   //nome de Espanha, apagado, sÃ³ para se perceber a fronteira;
-  const pt = lingua === "pt";
   let [x, y] = mapaPonto(-7.3, 42.75);
-  letreiro(ctx, pt ? "ESPANHA" : "SPAIN", x, y, 26, creme + "45", 9, titulo);
+  letreiro(ctx, "SPAIN", x, y, 26, creme + "45", 9, titulo);
 
   //cidades: um ponto e o nome por baixo;
   CIDADES.forEach(([nome, lat, lng]) => {

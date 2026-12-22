@@ -4,48 +4,31 @@
   "facebook": "leonoroliveiralima",
   "email": "",
   "estudio": {
-    "nome": "Blackwoods Studio",
+    "nome": "Blackwoods Tattoo Studio",
     "cidade": "Guimarães",
-    "morada": "Centro histórico, Guimarães",
+    "morada": "Rua Teixeira Pascoais, 339, Loja 3, Guimarães",
     "lat": 41.4425,
     "lng": -8.2918,
-    "marcacao": {
-      "pt": "Apenas por marcação",
-      "en": "By appointment only"
-    }
+    "marcacao": "By appointment only"
   },
   "inicio": {
-    "frase": {
-      "pt": "Tatuagens feitas à mão, ponto a ponto, no Blackwoods Studio, em Guimarães.",
-      "en": "Tattoos made by hand, dot by dot, at Blackwoods Studio in Guimarães."
-    },
-    "sobre": {
-      "pt": [
-        "Chamo-me Leonor e sou tatuadora no Blackwoods Studio, em Guimarães.",
-        "Trabalho em dotwork, ornamental, botânico e geométrico, sempre com tintas e produtos naturais. Cada desenho é pensado para o corpo de quem o vai receber."
-      ],
-      "en": [
-        "I'm Leonor, a tattoo artist at Blackwoods Studio in Guimarães.",
-        "I do dotwork, ornamental, botanical and geometric tattoos, always with natural inks and products. Every design is made for the body of the person who wears it."
-      ]
-    }
+    "bio": [
+      "Nature and art lover, fighting for her dreams",
+      "Blackwoods Tattoo Studio",
+      "Guimarães / Portugal",
+      "Pro-Team Bepanthen Tattoo"
+    ],
+    "sobre": [
+      "I'm passionate about art, and I find inspiration and peace in nature.",
+      "I chose to become a tattoo artist as a way of helping others through my work: marking memories, goals and journeys on the skin."
+    ]
   },
   "sobre": {
-    "texto": {
-      "pt": [
-        "Chamo-me Leonor Lima e sou tatuadora no Blackwoods Studio, em Guimarães.",
-        "Trabalho em dotwork, ornamental, botânico e geométrico. Gosto de desenhos que acompanham a forma do corpo e que se mantêm bonitos ao longo dos anos.",
-        "Utilizo tintas e produtos naturais em todo o trabalho, desde o desenho até ao tratamento."
-      ],
-      "en": [
-        "I'm Leonor Lima, a tattoo artist at Blackwoods Studio in Guimarães.",
-        "I do dotwork, ornamental, botanical and geometric tattoos. I like designs that follow the shape of the body and age well.",
-        "I use natural inks and products throughout my work, from the design to the aftercare."
-      ]
-    }
+    "texto": [
+      "I'm passionate about art, and I find inspiration and peace in nature.",
+      "I've been volunteering since I was five years old, and I chose to become a tattoo artist as a way of helping others through my work: marking memories, goals and journeys on the skin, and helping people love themselves more and respect their bodies.",
+      "I have a degree in Art and Drawing, and I currently teach art to children."
+    ]
   },
-  "parceria": {
-    "pt": "Em parceria com a *Bepanthene Tattoo*.",
-    "en": "In partnership with *Bepanthene Tattoo*."
-  }
+  "parceria": "Pro-Team *Bepanthen Tattoo*."
 }
