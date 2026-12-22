@@ -306,12 +306,12 @@ function ligarMapa() {
     return;
   }
 
-  //só começa quando metade do mapa está à vista, senão a animação acabava antes de a pessoa lá chegar;
+  //começa quando um terço do mapa está à vista, assim não se fica à espera do castelo;
   const observador = new IntersectionObserver((entradas) => {
     if (!entradas[0].isIntersecting) return;
     cena.classList.add("visivel");
     observador.disconnect();
-  }, { threshold: 0.5 });
+  }, { threshold: 0.3 });
   observador.observe(cena);
 
   //no computador o mapa segue um pouco o rato, parece que está mesmo em cima da mesa;

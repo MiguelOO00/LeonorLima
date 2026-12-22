@@ -12,13 +12,13 @@
 let SITE = {};        //textos e contactos (conteudo/site.json);
 let PORTEFOLIO = {};  //estilos e fotos (conteudo/portefolio.json);
 let PROJETOS = {};    //projetos à venda (conteudo/projetos.json);
-let INSTAGRAM = {};   //tatuagens recentes, que o GitHub vai buscar ao Instagram (conteudo/instagram.json);
 
-const PAGINAS = ["inicio", "sobre", "portefolio", "loja", "estudio"];
+const PAGINAS = ["inicio", "sobre", "portefolio", "loja", "estudio", "blackwoods"];
 let pagina = "inicio";
 let estiloAtual = "todos";  //filtro do portefólio;
 let fotosAtuais = [];       //as fotos que estão na galeria, pela ordem;
-let fotosFaixa = [];        //as fotos ao calhas da faixa do Sobre mim;
+let fotosFaixa = [];
+let fotosEstudio = [];      //as fotos do estúdio, na página Blackwoods;        //as fotos ao calhas da faixa do Sobre mim;
 let listaAberta = [];       //a lista que as setas da foto em grande percorrem (a da galeria ou a da faixa);
 let fotoAberta = 0;
 
@@ -100,25 +100,28 @@ function escreverTextos() {
 }
 
 
-// ---------- 4. Início: últimos trabalhos ----------
+// ---------- 4. Início: alguns trabalhos ----------
 
 function pastaDoEstilo(estilo) { //as fotos de cada estilo estão em imagens/portefolio/nome-do-estilo/;
   return `imagens/portefolio/${soLetras(estilo.id)}/`;
 }
 
-//as publicações mais recentes do Instagram; o ficheiro é atualizado sozinho pelo GitHub (ver .github/scripts/instagram.mjs);
+//as fotos que ela escolheu para o início; aparecem as primeiras 8, e a foto em grande deixa passar por todas;
+let fotosInicio = [];
+
 function desenharUltimos() {
-  const publicacoes = (INSTAGRAM.publicacoes || []).slice(0, 8);
-  $("recentes").hidden = publicacoes.length === 0; //enquanto o Instagram não estiver ligado, esta parte não aparece;
-  $("ultimos").innerHTML = publicacoes.map((p) => {
-    const foto = linkSeguro(p.foto);
-    const link = String(p.link || "").startsWith("https://www.instagram.com/") ? p.link : linkInstagram(); //só aceita links do Instagram;
-    return `
-    <a href="${limpo(link)}" target="_blank" rel="noopener noreferrer">
-      <img src="${limpo(foto)}" alt="Recent tattoo by Leonor Lima" width="640" height="640" loading="lazy" decoding="async">
-    </a>`;
-  }).join("");
-  $("ultimosInstagram").href = linkInstagram();
+  fotosInicio = (SITE.inicio.trabalhos || []).map((f) => ({
+    mini: "imagens/trabalhos/mini/" + soLetras(f.foto).replace("..", ""),
+    grande: "imagens/trabalhos/" + soLetras(f.foto).replace("..", ""),
+    w: Number(f.w) || 4,
+    h: Number(f.h) || 5,
+    nome: "Tattoo by Leonor Lima"
+  }));
+  $("trabalhos").hidden = fotosInicio.length === 0;
+  $("ultimos").innerHTML = fotosInicio.slice(0, 8).map((f, i) => `
+    <button type="button" data-foto="${i}">
+      <img src="${f.mini}" alt="${f.nome}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async">
+    </button>`).join("");
 }
 
 
@@ -227,7 +230,64 @@ function ligarFaixa() {
 }
 
 
-// ---------- 7. Foto em grande ----------
+// ---------- 7. Página do estúdio ----------
+
+function desenharEstudio() {
+  const e = SITE.estudio;
+  $("bwNome").textContent = e.nome;
+  $("bwCidade").textContent = `${e.cidade}, Portugal`;
+  //o texto do estúdio vem do site.json; enquanto estiver vazio fica uma frase geral;
+  $("bwTexto").innerHTML = (e.texto && e.texto.length)
+    ? paragrafos(e.texto)
+    : `<p>I tattoo at ${limpo(e.nome)}, in ${limpo(e.cidade)}.</p>`;
+  $("bwMorada").textContent = e.morada;
+  $("bwMarcacao").textContent = e.marcacao;
+  $("bwInstagram").textContent = "@" + SITE.instagram;
+  $("bwMapa").href = linkMapa();
+
+  //as fotos estão em imagens/estudio/ e aparecem todas na grelha de baixo;
+  fotosEstudio = (e.fotos || []).map((f) => ({
+    grande: "imagens/estudio/" + soLetras(f.foto).replace("..", ""),
+    w: Number(f.w) || 4,
+    h: Number(f.h) || 5,
+    nome: e.nome
+  }));
+  $("bwGaleria").hidden = fotosEstudio.length === 0; //enquanto não há fotos esta parte fica escondida;
+  $("bwFotos").innerHTML = fotosEstudio.map((f, i) => `
+    <button type="button" data-foto="${i}">
+      <img src="${f.grande}" alt="${limpo(f.nome)}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async">
+    </button>`).join("");
+}
+
+
+// ---------- 8. Mensagem já escrita para o Instagram ----------
+
+//o Instagram não deixa abrir a conversa com o texto já escrito (o WhatsApp deixa), por isso o site copia a mensagem
+//e a pessoa só tem de a colar na conversa, como no site do Lang Space;
+const MENSAGEM_MARCAR = "Hi Leonor! I'd like to book a tattoo.\nIdea: \nPlacement: \nSize: ";
+
+function copiar(texto) { //copia o texto; se o browser não deixar, usa o método antigo;
+  const metodoAntigo = () => {
+    const caixa = document.createElement("textarea");
+    caixa.value = texto;
+    document.body.appendChild(caixa);
+    caixa.select();
+    try { document.execCommand("copy"); } catch (e) { }
+    caixa.remove();
+  };
+  try { navigator.clipboard.writeText(texto).catch(metodoAntigo); }
+  catch (e) { metodoAntigo(); }
+}
+
+let tempoAviso;
+function mostrarAviso() { //o aviso "Message copied" fica 4 segundos no ecrã;
+  $("avisoCopia").hidden = false;
+  clearTimeout(tempoAviso);
+  tempoAviso = setTimeout(() => $("avisoCopia").hidden = true, 4000);
+}
+
+
+// ---------- 9. Foto em grande ----------
 
 function mostrarFoto(i) {
   fotoAberta = (i + listaAberta.length) % listaAberta.length; //depois da última volta à primeira;
@@ -247,7 +307,7 @@ function abrirFoto(lista, i) {
 }
 
 
-// ---------- 8. Loja ----------
+// ---------- 10. Loja ----------
 
 function desenharProjetos() {
   const html = PROJETOS.projetos.map((p) => {
@@ -263,7 +323,7 @@ function desenharProjetos() {
         <h3>${texto(p.nome)}</h3>
         <p>${texto(p.texto)}</p>
         <p class="preco">${preco}</p>
-        <a class="botao linha" href="${linkMensagem()}" target="_blank" rel="noopener noreferrer">I want this one</a>
+        <a class="botao linha" href="${linkMensagem()}" data-mensagem="Hi Leonor! I'm interested in the ${limpo(p.nome)} from your website." target="_blank" rel="noopener noreferrer">I want this one</a>
       </article>`;
   });
   $("projetos").innerHTML = html.join("");
@@ -271,7 +331,7 @@ function desenharProjetos() {
 }
 
 
-// ---------- 9. Páginas ----------
+// ---------- 11. Páginas ----------
 
 function abrirMenu(aberto) {
   $("barra").classList.toggle("aberta", aberto);
@@ -289,9 +349,10 @@ function ir(destino) {
   void $(destino).offsetWidth; //obriga o browser a reparar que a classe saiu, senão a animação não voltava a correr;
   $(destino).classList.add("entrar");
 
-  //a página aberta fica marcada a dourado na barra;
+  //a página aberta fica marcada a dourado na barra; a do Blackwoods marca "The studio", porque se chega lá pelo mapa;
+  const naBarra = destino === "blackwoods" ? "estudio" : destino;
   document.querySelectorAll(".links a").forEach((a) => {
-    a.classList.toggle("atual", a.dataset.ir === destino);
+    a.classList.toggle("atual", a.dataset.ir === naBarra);
   });
   abrirMenu(false);
 
@@ -313,7 +374,7 @@ function paginaDoLink() { //o nome da página vem a seguir ao # do link (ex.: si
 }
 
 
-// ---------- 10. Animação ao fazer scroll ----------
+// ---------- 12. Animação ao fazer scroll ----------
 
 const semAnimacoes = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -330,7 +391,7 @@ const observador = ("IntersectionObserver" in window && !semAnimacoes)
 
 function revelar() { //os cartões e as fotos novas aparecem a subir quando entram no ecrã;
   if (!observador) return;
-  document.querySelectorAll(".ultimos a, .galeria button, .projeto, .quem-foto")
+  document.querySelectorAll(".ultimos button, .galeria button, .projeto, .quem-foto")
     .forEach((el) => {
       if (el.dataset.visto || el.closest("[hidden]")) return; //nas páginas escondidas espera-se pela vez delas;
       el.dataset.visto = "1";
@@ -340,7 +401,7 @@ function revelar() { //os cartões e as fotos novas aparecem a subir quando entr
 }
 
 
-// ---------- 11. Eventos ----------
+// ---------- 13. Eventos ----------
 
 function ligarEventos() {
   //todos os links de mudar de página têm data-ir, por isso basta um só ouvinte para todos;
@@ -354,6 +415,15 @@ function ligarEventos() {
   });
   window.addEventListener("popstate", () => ir(paginaDoLink()));
 
+  //antes de abrir o Instagram copia a mensagem (a de marcar ou a do produto da loja);
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("[data-marcar], [data-mensagem]");
+    if (!link) return;
+    copiar(link.dataset.mensagem || MENSAGEM_MARCAR);
+    mostrarAviso();
+  });
+
+
   $("hamburguer").addEventListener("click", () => abrirMenu(!$("barra").classList.contains("aberta")));
 
   $("filtros").addEventListener("click", (e) => {
@@ -363,6 +433,14 @@ function ligarEventos() {
   $("galeria").addEventListener("click", (e) => {
     const botao = e.target.closest("[data-foto]");
     if (botao) abrirFoto(fotosAtuais, Number(botao.dataset.foto));
+  });
+  $("ultimos").addEventListener("click", (e) => {
+    const botao = e.target.closest("[data-foto]");
+    if (botao) abrirFoto(fotosInicio, Number(botao.dataset.foto));
+  });
+  $("bwFotos").addEventListener("click", (e) => {
+    const botao = e.target.closest("[data-foto]");
+    if (botao) abrirFoto(fotosEstudio, Number(botao.dataset.foto));
   });
   $("faixaFotos").addEventListener("click", (e) => {
     const botao = e.target.closest("[data-foto]");
@@ -399,12 +477,11 @@ function ligarEventos() {
 }
 
 
-// ---------- 12. Arranque ----------
+// ---------- 14. Arranque ----------
 
 async function carregarConteudo() { //lê os 3 ficheiros ao mesmo tempo, assim demora o tempo do mais lento e não a soma;
   const ler = (nome) => fetch(`conteudo/${nome}.json`, { cache: "no-cache" }).then((r) => r.json());
   [SITE, PORTEFOLIO, PROJETOS] = await Promise.all(["site", "portefolio", "projetos"].map(ler));
-  INSTAGRAM = await ler("instagram").catch(() => ({})); //se ainda não existir, o resto do site funciona na mesma;
 }
 
 async function iniciar() {
@@ -421,6 +498,7 @@ async function iniciar() {
   desenharFaixa();
   desenharFiltros();
   desenharProjetos();
+  desenharEstudio();
   ligarEventos();
   ligarMapa();
   ligarFaixa();

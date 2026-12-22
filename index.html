@@ -15,7 +15,7 @@
   <!-- as letras pedem-se logo no início, para os títulos não aparecerem primeiro com outra letra; -->
   <link rel="preload" href="letras/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="letras/eb-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="estilos.css?v=15">
+  <link rel="stylesheet" href="estilos.css?v=18">
 </head>
 <body class="a-carregar">
 
@@ -31,7 +31,7 @@
       <a href="#portefolio" data-ir="portefolio">Portfolio</a>
       <a href="#loja" data-ir="loja">Shop</a>
       <a href="#estudio" data-ir="estudio">The studio</a>
-    </nav>
+    </nav>git add .
     <div class="barra-acoes">
       <a class="botao ouro so-pc" data-marcar href="#" target="_blank" rel="noopener noreferrer">Book</a>
       <button class="hamburguer" id="hamburguer" type="button" aria-expanded="false" aria-controls="links" aria-label="Open the menu">
@@ -66,12 +66,12 @@
       </div>
     </section>
 
-    <!-- tatuagens recentes: vêm sozinhas do Instagram dela; enquanto não houver nenhuma, esta parte fica escondida; -->
-    <section class="secao" id="recentes" hidden>
+    <!-- alguns trabalhos dela, escolhidos por ela (conteudo/site.json > inicio > trabalhos); -->
+    <section class="secao" id="trabalhos">
       <div class="wrap">
         <div class="cabecalho">
-          <h2 class="titulo-secao">Recent tattoos</h2>
-          <a class="mais" id="ultimosInstagram" href="#" target="_blank" rel="noopener noreferrer">See more on Instagram</a>
+          <h2 class="titulo-secao">Some of my work</h2>
+          <a class="mais" href="#portefolio" data-ir="portefolio">See the portfolio</a>
         </div>
         <div class="ultimos" id="ultimos"></div>
       </div>
@@ -145,17 +145,20 @@
       <header class="topo">
         <h1>The studio</h1>
         <span class="pontos" aria-hidden="true"></span>
-        <p>I tattoo at Blackwoods Studio in Guimarães. By appointment only.</p>
+        <p>I tattoo at Blackwoods Tattoo Studio in Guimarães. By appointment only.</p>
       </header>
 
       <div class="estudio-grelha">
         <!-- mapa com o castelo de Guimarães, desenhado pelo mapa.js; -->
-        <div class="mapa-cena" id="mapaCena" role="img" aria-label="Map of Portugal with Guimarães castle, where the studio is">
+        <div class="mapa-cena" id="mapaCena">
           <div class="mapa-plano" id="mapaPlano">
-            <canvas id="mapaTerra" aria-hidden="true"></canvas>
+            <canvas id="mapaTerra" role="img" aria-label="Map of Portugal with Guimarães castle, where the studio is"></canvas>
             <div class="mapa-alvo" id="mapaAlvo">
               <span class="onda"></span><span class="onda"></span>
-              <img class="castelo" src="imagens/castelo.svg" alt="" width="220" height="210">
+              <!-- o castelo é um link: ao carregar abre a página do estúdio, como os links da barra; -->
+              <a class="castelo" href="#blackwoods" data-ir="blackwoods" aria-label="About Blackwoods Tattoo Studio">
+                <img src="imagens/castelo.svg" alt="" width="220" height="210">
+              </a>
             </div>
           </div>
         </div>
@@ -164,12 +167,52 @@
           <p class="subtitulo" id="estudioCidade"></p>
           <p id="estudioMorada"></p>
           <p class="cinza" id="estudioMarcacao"></p>
+          <p class="dica">Click on the castle to see the studio.</p>
           <div class="botoes">
             <a class="botao ouro" data-marcar href="#" target="_blank" rel="noopener noreferrer">Book on Instagram</a>
             <a class="botao linha" id="estudioMapa" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
           </div>
         </div>
       </div>
+    </div>
+  </main>
+
+
+  <!-- ===== PÁGINA: BLACKWOODS (abre ao carregar no castelo) ===== -->
+  <main id="blackwoods" class="pagina" hidden>
+    <div class="wrap">
+      <header class="topo">
+        <a class="voltar" href="#estudio" data-ir="estudio">Back to the map</a>
+        <h1 id="bwNome"></h1>
+        <span class="pontos" aria-hidden="true"></span>
+        <p id="bwCidade"></p>
+      </header>
+
+      <div class="bw-grelha">
+        <!-- o mesmo castelo do mapa, que se levanta outra vez quando a página abre; -->
+        <img class="bw-castelo" src="imagens/castelo.svg" alt="Guimarães castle" width="220" height="210">
+        <div class="bw-texto">
+          <div id="bwTexto"></div>
+          <dl class="bw-dados">
+            <dt>Address</dt>
+            <dd id="bwMorada"></dd>
+            <dt>Bookings</dt>
+            <dd id="bwMarcacao"></dd>
+            <dt>Instagram</dt>
+            <dd><a data-instagram href="#" target="_blank" rel="noopener noreferrer" id="bwInstagram"></a></dd>
+          </dl>
+          <div class="botoes">
+            <a class="botao ouro" data-marcar href="#" target="_blank" rel="noopener noreferrer">Book a session</a>
+            <a class="botao linha" id="bwMapa" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- fotos do estúdio; fica escondido até haver fotos no site.json; -->
+      <section class="bw-galeria" id="bwGaleria" hidden>
+        <h2 class="titulo-secao">Inside the studio</h2>
+        <div class="ultimos" id="bwFotos"></div>
+      </section>
     </div>
   </main>
 
@@ -234,6 +277,9 @@
     <a class="botao linha" href="#portefolio" data-ir="portefolio">Portfolio</a>
   </div>
 
+  <!-- aviso de que a mensagem foi copiada, para colar no Instagram; -->
+  <p class="aviso-copia" id="avisoCopia" role="status" hidden>Message copied. Paste it in the Instagram chat.</p>
+
   <!-- foto em grande, com setas para passar; -->
   <dialog class="foto-grande" id="fotoGrande">
     <img id="fotoGrandeImg" alt="">
@@ -244,9 +290,9 @@
   </dialog>
 
   <!-- o mapa.js vem antes do site.js, porque o site.js usa as funções dele; -->
-  <script src="mapa.js?v=15"></script>
-  <script src="site.js?v=15"></script>
+  <script src="mapa.js?v=18"></script>
+  <script src="site.js?v=18"></script>
   <!-- mandala de pontos do fundo; para a tirar, apaga só esta linha; -->
-  <script src="mandala.js?v=15"></script>
+  <script src="mandala.js?v=18"></script>
 </body>
 </html>

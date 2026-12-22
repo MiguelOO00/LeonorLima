@@ -9,7 +9,9 @@
     "morada": "Rua Teixeira Pascoais, 339, Loja 3, Guimarães",
     "lat": 41.4425,
     "lng": -8.2918,
-    "marcacao": "By appointment only"
+    "marcacao": "By appointment only",
+    "texto": [],
+    "fotos": []
   },
   "inicio": {
     "bio": [
@@ -21,6 +23,118 @@
     "sobre": [
       "I'm passionate about art, and I find inspiration and peace in nature.",
       "I chose to become a tattoo artist as a way of helping others through my work: marking memories, goals and journeys on the skin."
+    ],
+    "trabalhos": [
+      {
+        "foto": "trabalho-01.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-02.jpg",
+        "w": 1124,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-03.jpg",
+        "w": 1050,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-04.jpg",
+        "w": 1124,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-05.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-06.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-07.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-08.jpg",
+        "w": 1050,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-09.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-10.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-11.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-12.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-13.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-14.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-15.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-16.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-17.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-18.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-19.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-20.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-21.jpg",
+        "w": 1120,
+        "h": 1400
+      },
+      {
+        "foto": "trabalho-22.jpg",
+        "w": 1120,
+        "h": 1400
+      }
     ]
   },
   "sobre": {
